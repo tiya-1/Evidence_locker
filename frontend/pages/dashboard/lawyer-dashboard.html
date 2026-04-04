@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Litigation Workspace | LegalLink</title>
+  <link rel="stylesheet" href="../../css/transitions.css">
+  <link rel="stylesheet" href="../../css/lawyer-dashboard.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="dashboard-app">
+    <aside class="sidebar">
+      <div class="brand-block">
+        <div class="brand-mark">LL</div>
+        <div>
+          <h1>LegalLink</h1>
+          <p>Litigation Command</p>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="#" data-tab="dashboard" class="nav-link active" onclick="switchTab('dashboard'); return false;"><i data-lucide="layout-dashboard"></i>Dashboard</a>
+        <a href="#" data-tab="cases" class="nav-link" onclick="switchTab('cases'); return false;"><i data-lucide="briefcase"></i>Cases</a>
+        <a href="#" data-tab="evidence" class="nav-link" onclick="switchTab('evidence'); return false;"><i data-lucide="shield-check"></i>Evidence</a>
+        <a href="#" data-tab="ai-strategy" class="nav-link" onclick="switchTab('ai-strategy'); return false;"><i data-lucide="sparkles"></i>AI Strategy</a>
+        <a href="../evidence/evidence-manager.html" class="nav-link"><i data-lucide="vault"></i>Evidence Locker</a>
+        <a href="../about/about.html" class="nav-link"><i data-lucide="info"></i>About</a>
+        <a href="../support/support.html" class="nav-link"><i data-lucide="life-buoy"></i>Support</a>
+      </nav>
+
+      <div class="sidebar-foot">
+        <p>Session secured</p>
+        <button class="btn-logout" onclick="logout()"><i data-lucide="log-out"></i>Logout</button>
+      </div>
+    </aside>
+
+    <div class="sidebar-overlay"></div>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div>
+          <p class="kicker">Operations App</p>
+          <h2>Litigation Workspace</h2>
+          <p class="subtitle">Run case intake, evidence lifecycle, and legal actions from a unified app shell.</p>
+        </div>
+        <div class="topbar-actions">
+          <button class="icon-btn sidebar-toggle" data-sidebar-toggle aria-label="Toggle sidebar"><i data-lucide="panel-left"></i></button>
+          <div class="status-chip"><span class="dot"></span>Secure Session</div>
+          <input class="global-search" type="text" placeholder="Search clients, case IDs, evidence hashes">
+          <button id="openCommandPalette" class="icon-btn" aria-label="Open command palette"><i data-lucide="command"></i></button>
+          <a class="app-link" href="../about/about.html">About</a>
+          <a class="app-link" href="../support/support.html">Support</a>
+        </div>
+      </header>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="dashboard" onclick="switchTab('dashboard')">Overview</button>
+        <button class="tab-btn" data-tab="cases" onclick="switchTab('cases')">Case Desk</button>
+        <button class="tab-btn" data-tab="evidence" onclick="switchTab('evidence')">Evidence Desk</button>
+        <button class="tab-btn" data-tab="ai-strategy" onclick="switchTab('ai-strategy')">AI Strategy</button>
+      </div>
+
+      <section id="dashboard-tab" class="tab-content active">
+        <div class="kpi-grid">
+          <article class="kpi-card">
+            <p>Total Cases</p>
+            <h3 id="total-cases">0</h3>
+          </article>
+          <article class="kpi-card">
+            <p>Active Cases</p>
+            <h3 id="active-cases">0</h3>
+          </article>
+          <article class="kpi-card">
+            <p>Evidence Files</p>
+            <h3 id="total-evidence">0</h3>
+          </article>
+          <article class="kpi-card">
+            <p>Verified Evidence</p>
+            <h3 id="verified-evidence">0</h3>
+          </article>
+        </div>
+
+        <div class="panel-stack">
+          <section class="panel quick-actions-panel">
+            <div class="panel-head">
+              <h3>Quick Actions</h3>
+              <span>One-click workflows</span>
+            </div>
+            <div class="quick-actions">
+              <button class="app-action" onclick="switchTab('cases')"><i data-lucide="plus-circle"></i>Open Case Desk</button>
+              <button class="app-action" onclick="switchTab('evidence')"><i data-lucide="upload-cloud"></i>Upload Evidence</button>
+              <button class="app-action" onclick="switchTab('ai-strategy')"><i data-lucide="sparkles"></i>Run AI Strategy</button>
+              <a class="app-action" href="../evidence/evidence-manager.html"><i data-lucide="shield"></i>Integrity Locker</a>
+              <a class="app-action" href="../support/support.html"><i data-lucide="messages-square"></i>Get Support</a>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <h3>Recent Cases</h3>
+              <span>Live feed</span>
+            </div>
+            <div id="recent-cases">
+              <p class="empty-state">Loading recent cases...</p>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="cases-tab" class="tab-content">
+        <div class="split-grid">
+          <section class="panel">
+            <div class="panel-head">
+              <h3>Create New Case</h3>
+              <span>Mandatory fields marked *</span>
+            </div>
+
+            <div class="form-grid">
+              <label>Case Title *<input id="case-title" type="text" placeholder="State v. Alex"></label>
+              <label>Client Name *<input id="case-client-name" type="text" placeholder="Client full name"></label>
+              <label>Phone *<input id="case-phone" type="text" placeholder="+91 98xxxxxx"></label>
+              <label>City *<input id="case-city" type="text" placeholder="Mumbai"></label>
+              <label>Case Type *
+                <select id="case-type">
+                  <option value="">Select type</option>
+                  <option value="Civil">Civil</option>
+                  <option value="Criminal">Criminal</option>
+                  <option value="Corporate">Corporate</option>
+                  <option value="Family">Family</option>
+                  <option value="Property">Property</option>
+                </select>
+              </label>
+              <label>Urgency
+                <select id="case-urgency">
+                  <option value="moderate">Moderate</option>
+                  <option value="urgent">Urgent</option>
+                  <option value="emergency">Emergency</option>
+                </select>
+              </label>
+              <label>Incident Date & Time
+                <input id="case-incident-datetime" type="datetime-local">
+              </label>
+              <label class="full">Description *
+                <textarea id="case-description" rows="4" placeholder="Case summary, facts, and next action"></textarea>
+                <small id="case-description-hint" style="display:block;margin-top:6px;color:#64748b;"></small>
+                <div id="case-description-options" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;"></div>
+              </label>
+            </div>
+
+            <p id="case-success" class="message success" style="display:none;">Case created successfully.</p>
+            <p id="case-error" class="message error" style="display:none;"></p>
+            <button class="btn-primary" onclick="createCase()">Create Case</button>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <h3>All Cases</h3>
+              <span>Synced with backend</span>
+            </div>
+            <div id="empty-cases" class="empty-state" style="display:none;">No cases found. Create one to begin.</div>
+            <div id="cases-list"></div>
+          </section>
+        </div>
+      </section>
+
+      <section id="evidence-tab" class="tab-content">
+        <div class="split-grid">
+          <section class="panel">
+            <div class="panel-head">
+              <h3>Upload Evidence</h3>
+              <span>Chain-of-custody ready</span>
+            </div>
+
+            <div class="form-grid">
+              <label>Case *
+                <select id="evidence-case-id">
+                  <option value="">Choose a case...</option>
+                </select>
+              </label>
+              <label>Title *<input id="evidence-title" type="text" placeholder="CCTV recording"></label>
+              <label>Type *
+                <select id="evidence-type">
+                  <option value="">Choose type</option>
+                  <option value="document">Document</option>
+                  <option value="photo">Photo</option>
+                  <option value="video">Video</option>
+                  <option value="voice">Voice</option>
+                  <option value="text">Text</option>
+                  <option value="email">Email</option>
+                  <option value="contract">Contract</option>
+                  <option value="other">Other</option>
+                </select>
+              </label>
+              <label>File *<input id="evidence-file" type="file"></label>
+              <label class="full">Tags<input id="evidence-tags" type="text" placeholder="witness, original, urgent"></label>
+            </div>
+
+            <p id="evidence-success" class="message success" style="display:none;">Evidence uploaded successfully.</p>
+            <p id="evidence-error" class="message error" style="display:none;"></p>
+            <button class="btn-primary" onclick="uploadEvidence()">Upload Evidence</button>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <h3>Evidence Stream</h3>
+              <span>All cases</span>
+            </div>
+            <div id="empty-evidence" class="empty-state" style="display:none;">No evidence uploaded yet.</div>
+            <div id="evidence-list"></div>
+          </section>
+        </div>
+      </section>
+
+      <section id="ai-strategy-tab" class="tab-content">
+        <section class="panel" style="display:flex;flex-direction:column;gap:10px;">
+          <div class="panel-head">
+            <h3>AI Strategy Chat</h3>
+            <span>Ask, get answers, and continue with follow-up questions</span>
+          </div>
+
+          <div class="form-grid">
+            <label>Choose Case (Optional)
+              <select id="ai-case-select">
+                <option value="">No case selected (general legal chat)</option>
+              </select>
+            </label>
+          </div>
+
+          <div id="ai-strategy-alert" class="message error" style="display:none;margin-bottom:0;"></div>
+          <div id="ai-strategy-error" class="message error" style="display:none;margin-top:0;"></div>
+          <div id="ai-strategy-meta" style="color:#64748b;"></div>
+
+          <div id="ai-strategy-output" style="height:420px;overflow-y:auto;border:1px solid #dbe3f2;border-radius:12px;padding:12px;background:#f8fbff;"></div>
+
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <textarea id="ai-strategy-question" rows="3" placeholder="Ask a legal question or follow-up..." style="width:100%;border:1px solid #cfd8ec;border-radius:14px;padding:12px 14px;font-family:'Source Sans 3',sans-serif;font-size:1rem;line-height:1.45;color:#1f2937;background:#ffffff;"></textarea>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button class="btn-primary" onclick="runAIStrategy('analysis')">Send</button>
+              <button class="btn-secondary" onclick="runAIStrategy('scenario')">Case Scenario Mode</button>
+            </div>
+          </div>
+
+          <div id="ai-evidence-verdict-map" style="margin-top:6px;"></div>
+          <div id="ai-strategy-citations" style="margin-top:6px;"></div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <div id="case-detail-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Case Details</h3>
+        <button onclick="closeModal('case-detail-modal')">x</button>
+      </div>
+      <div id="case-detail-content"></div>
+    </div>
+  </div>
+
+  <div id="seal-confirmation-modal" class="modal">
+    <div class="modal-content compact">
+      <div class="modal-header">
+        <h3>Seal Evidence</h3>
+      </div>
+      <p>This will make the evidence immutable. Continue?</p>
+      <div class="modal-actions">
+        <button class="btn-secondary" onclick="cancelSeal()">Cancel</button>
+        <button class="btn-primary" onclick="confirmSealEvidence()">Seal Now</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="success-modal" class="modal">
+    <div class="modal-content compact">
+      <h3 id="success-modal-title">Success</h3>
+      <p id="success-modal-message"></p>
+    </div>
+  </div>
+
+  <div id="modify-evidence-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Modify Evidence</h3>
+        <button onclick="closeModifyModal()">x</button>
+      </div>
+      <div class="form-grid">
+        <label class="full">Title<input id="modify-evidence-title" type="text"></label>
+        <label class="full">Description<textarea id="modify-evidence-description" rows="4"></textarea></label>
+        <label class="full">Tags<input id="modify-evidence-tags" type="text"></label>
+      </div>
+      <p id="modify-success" class="message success" style="display:none;">Updated successfully.</p>
+      <p id="modify-error" class="message error" style="display:none;"></p>
+      <div class="modal-actions">
+        <button class="btn-secondary" onclick="closeModifyModal()">Cancel</button>
+        <button class="btn-primary" onclick="submitModifyEvidence()">Save Changes</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modify-case-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Modify Case</h3>
+        <button onclick="closeModifyCaseModal()">x</button>
+      </div>
+      <div class="form-grid">
+        <label>Case Title *<input id="modify-case-title" type="text"></label>
+        <label>Client Name *<input id="modify-case-name" type="text"></label>
+        <label>Phone *<input id="modify-case-phone" type="text"></label>
+        <label>City *<input id="modify-case-city" type="text"></label>
+        <label>Case Type *<input id="modify-case-type" type="text"></label>
+        <label>Urgency
+          <select id="modify-case-urgency">
+            <option value="not_urgent">Not Urgent</option>
+            <option value="moderate">Moderate</option>
+            <option value="urgent">Urgent</option>
+            <option value="emergency">Emergency</option>
+          </select>
+        </label>
+        <label>Status
+          <select id="modify-case-status">
+            <option value="pending">Pending</option>
+            <option value="assigned">Assigned</option>
+            <option value="resolved">Resolved</option>
+          </select>
+        </label>
+        <label>Incident Date & Time
+          <input id="modify-case-incident-datetime" type="datetime-local">
+        </label>
+        <label class="full">Description *<textarea id="modify-case-description" rows="4"></textarea></label>
+      </div>
+      <p id="modify-case-success" class="message success" style="display:none;">Case updated successfully.</p>
+      <p id="modify-case-error" class="message error" style="display:none;"></p>
+      <div class="modal-actions">
+        <button class="btn-secondary" onclick="closeModifyCaseModal()">Cancel</button>
+        <button class="btn-primary" onclick="submitModifyCase()">Save Changes</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="evidence-detail-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Evidence Details</h3>
+        <button onclick="closeModal('evidence-detail-modal')">x</button>
+      </div>
+      <div id="evidence-detail-content"></div>
+    </div>
+  </div>
+
+  <div id="citation-detail-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Reference Case Detail</h3>
+        <button onclick="closeModal('citation-detail-modal')">x</button>
+      </div>
+      <div id="citation-detail-content"></div>
+    </div>
+  </div>
+
+  <div id="commandPalette" class="palette-overlay">
+    <div class="palette-panel" role="dialog" aria-modal="true" aria-label="Quick actions">
+      <div class="palette-header">
+        <i data-lucide="search"></i>
+        <input id="commandPaletteInput" type="text" placeholder="Type a command, e.g. 'new case' or 'support'">
+        <button class="palette-close" data-close-palette>x</button>
+      </div>
+      <div class="palette-list">
+        <button class="palette-item" data-command="go-dashboard"><i data-lucide="layout-dashboard"></i>Go to Overview</button>
+        <button class="palette-item" data-command="go-cases"><i data-lucide="briefcase"></i>Open Case Desk</button>
+        <button class="palette-item" data-command="go-evidence"><i data-lucide="shield-check"></i>Open Evidence Desk</button>
+        <button class="palette-item" data-command="new-case"><i data-lucide="plus-circle"></i>Start New Case</button>
+        <button class="palette-item" data-command="open-locker"><i data-lucide="vault"></i>Open Evidence Locker</button>
+        <button class="palette-item" data-command="open-about"><i data-lucide="info"></i>Open About Page</button>
+        <button class="palette-item" data-command="open-support"><i data-lucide="life-buoy"></i>Open Support Page</button>
+        <button class="palette-item" data-command="logout"><i data-lucide="log-out"></i>Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../js/lawyer-dashboard.js"></script>
+  <script src="../../js/ui-shell.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

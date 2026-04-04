@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f5f4ef;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  --brand: #0f766e;
+  --accent: #b45309;
+}
+
+body {
+  margin: 0;
+  font-family: 'Source Sans 3', sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 10% 10%, #ffe6d0 0, #ffe6d000 36%),
+    radial-gradient(circle at 90% 88%, #ccf4ee 0, #ccf4ee00 34%),
+    var(--bg);
+}
+
+.info-shell {
+  width: min(1080px, 96vw);
+  margin: 1.2rem auto;
+}
+
+.info-header {
+  border: 1px solid #eadcc9;
+  background: linear-gradient(120deg, #fff7ef, #ffffff);
+  border-radius: 18px;
+  padding: 1rem 1.2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.info-header h1 {
+  margin: 0.2rem 0 0;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.kicker {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.info-header p {
+  margin: 0.28rem 0 0;
+  color: var(--muted);
+}
+
+.back-link {
+  text-decoration: none;
+  border: 1px solid #ced7e2;
+  background: #fff;
+  color: #1f2f40;
+  border-radius: 10px;
+  font-weight: 700;
+  padding: 0.5rem 0.75rem;
+}
+
+.grid {
+  margin-top: 0.95rem;
+  display: grid;
+  gap: 0.85rem;
+  grid-template-columns: 1fr 1fr;
+}
+
+.card {
+  border: 1px solid #e7eaef;
+  border-radius: 14px;
+  background: var(--surface);
+  padding: 1rem;
+}
+
+.card h2 {
+  margin: 0;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.1rem;
+}
+
+.card p,
+.card li {
+  color: #4b5563;
+}
+
+.card ul {
+  margin: 0.6rem 0 0;
+  padding-left: 1rem;
+}
+
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.6rem;
+}
+
+.badge {
+  border: 1px solid #d6dbe5;
+  border-radius: 999px;
+  padding: 0.28rem 0.66rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #1f2937;
+  background: #f8fafc;
+}
+
+.contact-list {
+  display: grid;
+  gap: 0.55rem;
+  margin-top: 0.6rem;
+}
+
+.contact-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 0.65rem;
+  background: #fcfdfd;
+}
+
+.contact-item strong {
+  display: block;
+}
+
+@media (max-width: 800px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-header {
+    flex-direction: column;
+  }
+}

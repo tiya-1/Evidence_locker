@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evidence Locker | LegalLink</title>
+  <link rel="stylesheet" href="../../css/transitions.css">
+  <link rel="stylesheet" href="../../css/evidence-manager-redesign.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="evidence-shell">
+    <header class="header-bar">
+      <div>
+        <p class="kicker">Evidence Operations</p>
+        <h1>Evidence Locker</h1>
+        <p>Secure upload, verify integrity, and preserve legal chain-of-custody.</p>
+      </div>
+      <div class="header-actions">
+        <a href="../dashboard/lawyer-dashboard.html" class="link-btn">Back to Dashboard</a>
+        <a href="../about/about.html" class="link-btn">About</a>
+        <a href="../support/support.html" class="link-btn">Support</a>
+      </div>
+    </header>
+
+    <div class="workspace-grid">
+      <aside class="case-column">
+        <div class="column-head">
+          <h2>Case Selection</h2>
+          <span>Choose one</span>
+        </div>
+        <div id="casesList" class="cases-list">
+          <p class="loading">Loading cases...</p>
+        </div>
+      </aside>
+
+      <main class="main-column">
+        <section class="panel upload-panel">
+          <div class="panel-head">
+            <h2>Upload New Evidence</h2>
+            <p id="selectedCaseDisplay" class="case-info">Select a case to begin</p>
+          </div>
+
+          <form id="evidenceForm" class="upload-form" style="display:none;">
+            <div class="form-grid">
+              <label>Title *<input type="text" id="evidenceTitle" placeholder="Witness statement" required></label>
+              <label>Evidence Type *
+                <select id="evidenceType" required>
+                  <option value="">Select type</option>
+                  <option value="document">Document</option>
+                  <option value="photo">Photo</option>
+                  <option value="video">Video</option>
+                  <option value="voice">Voice</option>
+                  <option value="text">Text Note</option>
+                  <option value="email">Email</option>
+                  <option value="contract">Contract</option>
+                  <option value="other">Other</option>
+                </select>
+              </label>
+              <label class="full">Description<textarea id="evidenceDescription" rows="3" placeholder="Describe what this evidence establishes"></textarea></label>
+              <label>File *<input type="file" id="evidenceFile" required></label>
+              <label>Tags<input type="text" id="evidenceTags" placeholder="critical, witness, original"></label>
+            </div>
+
+            <small id="fileInfo" class="file-info"></small>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary"><i data-lucide="upload"></i>Upload Evidence</button>
+              <button type="button" class="btn-secondary" onclick="resetForm()">Clear</button>
+            </div>
+          </form>
+
+          <div id="noCase" class="no-case-message">
+            <i data-lucide="inbox"></i>
+            <p>Select a case to unlock the upload form</p>
+          </div>
+        </section>
+
+        <section class="panel list-panel">
+          <div class="panel-head split">
+            <h2>Evidence Records</h2>
+            <div class="controls">
+              <input type="text" id="searchEvidence" class="search-box" placeholder="Search evidence...">
+              <select id="filterStatus" class="filter-select">
+                <option value="">All Status</option>
+                <option value="uploaded">Uploaded</option>
+                <option value="verified">Verified</option>
+                <option value="sealed">Sealed</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="evidenceList" class="evidence-grid">
+            <p class="empty-state"><i data-lucide="search"></i>Select a case to view evidence.</p>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div id="evidenceModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle">Evidence Details</h3>
+        <button class="modal-close" onclick="closeModal()">x</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div id="verificationModal" class="modal">
+    <div class="modal-content verification-modal">
+      <div class="modal-header">
+        <h3>Integrity Verification</h3>
+        <button class="modal-close" onclick="closeVerificationModal()">x</button>
+      </div>
+      <div class="modal-body" id="verificationBody"></div>
+    </div>
+  </div>
+
+  <script src="../../js/evidence-manager.js"></script>
+  <script src="../../js/ui-shell.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

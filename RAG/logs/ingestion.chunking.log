@@ -1,0 +1,6 @@
+2026-04-03 21:48:40 - ingestion.chunking - INFO - [chunking.py:106] - Total chunks created: 8 from 8 documents
+2026-04-03 21:48:40 - ingestion.chunking - INFO - [chunking.py:221] - Chunked 8 documents into 8 chunks using 'default' strategy
+2026-04-03 21:50:09 - ingestion.chunking - INFO - [chunking.py:106] - Total chunks created: 8 from 8 documents
+2026-04-03 21:50:09 - ingestion.chunking - INFO - [chunking.py:221] - Chunked 8 documents into 8 chunks using 'default' strategy
+2026-04-03 23:17:06 - ingestion.chunking - INFO - [chunking.py:106] - Total chunks created: 8 from 8 documents
+2026-04-03 23:17:06 - ingestion.chunking - INFO - [chunking.py:221] - Chunked 8 documents into 8 chunks using 'default' strategy

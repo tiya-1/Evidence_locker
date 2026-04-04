@@ -1,0 +1,96 @@
+2026-04-03 21:50:11 - retrieval.retriever - INFO - [retriever.py:50] - Retrieving documents for query: '
+    My employer terminated my employment without ...'
+2026-04-03 21:50:11 - retrieval.retriever - INFO - [retriever.py:64] - Retrieved 0 relevant documents
+2026-04-03 21:52:45 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: '
+    My employer terminated my employment without ...'
+2026-04-03 21:53:22 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 1 relevant documents
+2026-04-03 21:59:47 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'My employer terminated me without notice after 5 y...'
+2026-04-03 22:00:24 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 0 relevant documents
+2026-04-03 22:01:47 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'My employer terminated me without notice after 5 y...'
+2026-04-03 22:02:20 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 1 relevant documents
+2026-04-03 22:02:22 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'termination without notice...'
+2026-04-03 22:02:23 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:03:39 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'My employer terminated me without notice after 5 y...'
+2026-04-03 22:04:11 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 1 relevant documents
+2026-04-03 22:04:12 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'termination without notice...'
+2026-04-03 22:04:12 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:08:15 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'My employer terminated me without notice after 5 y...'
+2026-04-03 22:08:17 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'dishonest appropriation of property...'
+2026-04-03 22:08:54 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 1 relevant documents
+2026-04-03 22:09:08 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 1 relevant documents
+2026-04-03 22:11:02 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'My employer terminated me without notice after 5 y...'
+2026-04-03 22:11:05 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 1 relevant documents
+2026-04-03 22:11:06 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'theft by deception and property fraud...'
+2026-04-03 22:11:06 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 1 relevant documents
+2026-04-03 22:22:21 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'My employer fired me without notice. What should I...'
+2026-04-03 22:22:30 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'My employer fired me without notice. What should I...'
+2026-04-03 22:22:30 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:22:31 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'My employer fired me without notice. What should I...'
+2026-04-03 22:22:31 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:22:53 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:23:23 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'My employer fired me without notice. What should I...'
+2026-04-03 22:23:25 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:23:25 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'My employer fired me without notice. What should I...'
+2026-04-03 22:23:25 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:31:24 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'My employer fired me without notice...'
+2026-04-03 22:31:54 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:38:37 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'Need sections and precedent scenario for wrongful ...'
+2026-04-03 22:38:37 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:38:37 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'Need sections and precedent scenario for wrongful ...'
+2026-04-03 22:38:37 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:39:45 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'Need sections and precedent scenario for wrongful ...'
+2026-04-03 22:40:17 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:40:18 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'Need sections and precedent scenario for wrongful ...'
+2026-04-03 22:40:18 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:40:18 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'Need sections and precedent scenario for wrongful ...'
+2026-04-03 22:40:18 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:53:10 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'Test Strategy Case 21207 | Criminal | Delhi | Clie...'
+2026-04-03 22:53:21 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:53:42 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'Show sections and scenario for contract breach...'
+2026-04-03 22:53:43 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:53:43 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'Show sections and scenario for contract breach...'
+2026-04-03 22:53:43 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:55:47 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'xyz123 | criminal | vresgetetg | qvvgqvg | applica...'
+2026-04-03 22:55:47 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 22:55:59 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'xyz123 | criminal | vresgetetg | qvvgqvg | past si...'
+2026-04-03 22:55:59 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 23:05:12 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'xyz case 1 | family | vghtrsxdg | qwv4arefgehrdydn...'
+2026-04-03 23:05:13 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 23:09:43 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'State vs Rohan Mehta (Workplace Harassment + Extor...'
+2026-04-03 23:09:44 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 23:12:39 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'Modal Detail Case | Criminal | Delhi | Assault all...'
+2026-04-03 23:12:39 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 23:13:20 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'Modal Detail Case | Criminal | Delhi | Assault all...'
+2026-04-03 23:13:20 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 23:15:53 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: '
+    My employer terminated my employment without ...'
+2026-04-03 23:16:23 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'Schema Verify Case | Criminal | Delhi | Case for v...'
+2026-04-03 23:17:07 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 23:18:56 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'Structured Citation Check | Criminal | Delhi | Che...'
+2026-04-03 23:18:56 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-03 23:20:22 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'State vs Rohan Mehta (Workplace Harassment + Extor...'
+2026-04-03 23:20:22 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-04 01:36:50 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'State vs Rohan Mehta (Workplace Harassment + Extor...'
+2026-04-04 01:37:58 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-04 01:48:38 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'what to do one of my client's mployer fired him wi...'
+2026-04-04 01:49:05 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-04 01:49:14 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'State vs Rohan Mehta (Workplace Harassment + Extor...'
+2026-04-04 01:49:14 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-04 01:49:49 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'State vs Rohan Mehta (Workplace Harassment + Extor...'
+2026-04-04 01:49:49 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-04 01:58:31 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'State vs Rohan Mehta (Workplace Harassment + Extor...'
+2026-04-04 01:58:56 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-04 02:00:30 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'State vs Rohan Mehta (Workplace Harassment + Extor...'
+2026-04-04 02:00:30 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-04 02:05:22 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'State vs Rohan Mehta (Workplace Harassment + Extor...'
+2026-04-04 02:05:49 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-04 02:06:16 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'State vs Rohan Mehta (Workplace Harassment + Extor...'
+2026-04-04 02:06:16 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-04 02:09:22 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'State vs Rohan Mehta (Workplace Harassment + Extor...'
+2026-04-04 02:09:44 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-04 02:10:03 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'State vs Rohan Mehta (Workplace Harassment + Extor...'
+2026-04-04 02:10:03 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-04 02:10:36 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'State vs Rohan Mehta (Workplace Harassment + Extor...'
+2026-04-04 02:10:36 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents
+2026-04-04 02:10:52 - retrieval.retriever - INFO - [retriever.py:66] - Retrieving documents for query: 'State vs Rohan Mehta (Workplace Harassment + Extor...'
+2026-04-04 02:10:52 - retrieval.retriever - INFO - [retriever.py:80] - Retrieved 5 relevant documents

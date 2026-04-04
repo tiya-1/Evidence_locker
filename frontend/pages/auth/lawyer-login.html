@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lawyer Portal | LegalLink</title>
+  <link rel="stylesheet" href="../../css/transitions.css">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-brand-panel">
+      <p class="eyebrow">Legal Operating Interface</p>
+      <h1>Win cases with disciplined evidence control.</h1>
+      <p>
+        LegalLink gives your team one place to run case timelines, chain-of-custody, and blockchain-backed evidence verification.
+      </p>
+      <div class="brand-points">
+        <span>AI-ready workflow</span>
+        <span>Immutable audit trail</span>
+        <span>Courtroom-grade records</span>
+      </div>
+    </section>
+
+    <section class="auth-panel">
+      <div class="badge">Lawyer Portal</div>
+      <h2>Sign in</h2>
+      <p class="subtitle">Continue to your secure workspace</p>
+
+      <div class="form-group">
+        <label for="loginUser">Email Address</label>
+        <input id="loginUser" type="email" placeholder="counsel@firm.com" autocomplete="email">
+      </div>
+
+      <div class="form-group">
+        <label for="loginPass">Password</label>
+        <input id="loginPass" type="password" placeholder="Enter your password" autocomplete="current-password">
+      </div>
+
+      <p class="error-msg" id="loginError" style="display: none;"></p>
+
+      <button class="btn-primary" onclick="login()">
+        Enter Dashboard
+      </button>
+
+      <p class="switch-auth">
+        New to LegalLink? <a href="lawyer-signup.html">Create an account</a>
+      </p>
+
+      <script src="../../js/auth.js"></script>
+      <script src="../../js/ui-shell.js"></script>
+    </section>
+  </main>
+
+</body>
+</html>

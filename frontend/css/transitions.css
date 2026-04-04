@@ -1,0 +1,25 @@
+body {
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 220ms ease, transform 220ms ease;
+}
+
+body.page-ready {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+body.page-exit {
+  opacity: 0;
+  transform: translateY(-8px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body,
+  body.page-ready,
+  body.page-exit {
+    transition: none;
+    transform: none;
+    opacity: 1;
+  }
+}

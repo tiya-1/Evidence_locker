@@ -1,0 +1,62 @@
+2026-04-03 21:50:11 - generation.generator - INFO - [generator.py:54] - Initialized OpenAI LLM: gpt-3.5-turbo
+2026-04-03 21:50:11 - generation.generator - INFO - [generator.py:72] - Generating response for dispute: 
+    My employer terminated my employment without ...
+2026-04-03 21:50:11 - generation.generator - ERROR - [generator.py:146] - Error generating with OpenAI: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-04-03 21:50:11 - generation.generator - INFO - [generator.py:94] - Response generated successfully
+2026-04-03 21:52:45 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 21:53:22 - generation.generator - INFO - [generator.py:87] - Generating response for dispute: 
+    My employer terminated my employment without ...
+2026-04-03 21:53:22 - generation.generator - WARNING - [generator.py:169] - OpenAI client unavailable, using fallback response
+2026-04-03 21:53:22 - generation.generator - INFO - [generator.py:109] - Response generated successfully
+2026-04-03 21:58:14 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 21:59:02 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 21:59:06 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 21:59:06 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 21:59:06 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 21:59:06 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 22:00:24 - generation.generator - INFO - [generator.py:87] - Generating response for dispute: My employer terminated me without notice after 5 y...
+2026-04-03 22:00:24 - generation.generator - WARNING - [generator.py:169] - OpenAI client unavailable, using fallback response
+2026-04-03 22:00:24 - generation.generator - INFO - [generator.py:109] - Response generated successfully
+2026-04-03 22:01:06 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 22:01:12 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 22:01:12 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 22:01:12 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 22:01:12 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 22:02:20 - generation.generator - INFO - [generator.py:87] - Generating response for dispute: My employer terminated me without notice after 5 y...
+2026-04-03 22:02:20 - generation.generator - WARNING - [generator.py:169] - OpenAI client unavailable, using fallback response
+2026-04-03 22:02:20 - generation.generator - INFO - [generator.py:109] - Response generated successfully
+2026-04-03 22:03:08 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 22:03:12 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 22:03:12 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 22:03:12 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 22:03:12 - generation.generator - WARNING - [generator.py:54] - OPENAI_API_KEY is not set. Falling back to template response mode.
+2026-04-03 22:04:11 - generation.generator - INFO - [generator.py:87] - Generating response for dispute: My employer terminated me without notice after 5 y...
+2026-04-03 22:04:11 - generation.generator - WARNING - [generator.py:169] - OpenAI client unavailable, using fallback response
+2026-04-03 22:04:11 - generation.generator - INFO - [generator.py:109] - Response generated successfully
+2026-04-03 22:08:54 - generation.generator - INFO - [generator.py:87] - Generating response for dispute: My employer terminated me without notice after 5 y...
+2026-04-03 22:08:54 - generation.generator - WARNING - [generator.py:169] - OpenAI client unavailable, using fallback response
+2026-04-03 22:08:54 - generation.generator - INFO - [generator.py:109] - Response generated successfully
+2026-04-03 22:11:05 - generation.generator - INFO - [generator.py:87] - Generating response for dispute: My employer terminated me without notice after 5 y...
+2026-04-03 22:11:05 - generation.generator - WARNING - [generator.py:169] - OpenAI client unavailable, using fallback response
+2026-04-03 22:11:05 - generation.generator - INFO - [generator.py:109] - Response generated successfully
+2026-04-03 22:26:49 - generation.generator - INFO - [generator.py:60] - Initialized OpenAI v1 client: gpt-3.5-turbo
+2026-04-03 22:28:50 - generation.generator - INFO - [generator.py:60] - Initialized OpenAI v1 client: gpt-3.5-turbo
+2026-04-03 22:29:51 - generation.generator - INFO - [generator.py:60] - Initialized OpenAI v1 client: gpt-3.5-turbo
+2026-04-03 22:39:17 - generation.generator - INFO - [generator.py:60] - Initialized OpenAI v1 client: gpt-3.5-turbo
+2026-04-03 23:15:53 - generation.generator - INFO - [generator.py:60] - Initialized OpenAI v1 client: gpt-3.5-turbo
+2026-04-03 23:16:02 - generation.generator - INFO - [generator.py:60] - Initialized OpenAI v1 client: gpt-3.5-turbo
+2026-04-03 23:18:18 - generation.generator - INFO - [generator.py:60] - Initialized OpenAI v1 client: gpt-3.5-turbo
+2026-04-04 01:30:33 - generation.generator - INFO - [generator.py:60] - Initialized OpenAI v1 client: gpt-3.5-turbo
+2026-04-04 01:48:03 - generation.generator - INFO - [generator.py:60] - Initialized OpenAI v1 client: gpt-3.5-turbo
+2026-04-04 01:57:58 - generation.generator - INFO - [generator.py:60] - Initialized OpenAI v1 client: gpt-3.5-turbo
+2026-04-04 02:05:04 - generation.generator - INFO - [generator.py:60] - Initialized OpenAI v1 client: gpt-3.5-turbo
+2026-04-04 02:09:11 - generation.generator - INFO - [generator.py:60] - Initialized OpenAI v1 client: gpt-3.5-turbo

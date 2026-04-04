@@ -1,0 +1,6 @@
+2026-04-03 21:48:40 - ingestion.loader - INFO - [loader.py:35] - Loaded 8 documents from C:\Users\sagar\Downloads\Legal-Link_webapp-main\RAG\data\raw\legal_knowledge_base.json
+2026-04-03 21:48:40 - ingestion.loader - INFO - [loader.py:95] - Total documents loaded: 8
+2026-04-03 21:48:40 - ingestion.loader - INFO - [loader.py:152] - Saved 8 processed documents to C:\Users\sagar\Downloads\Legal-Link_webapp-main\RAG\data\processed\processed_documents.json
+2026-04-03 23:17:05 - ingestion.loader - INFO - [loader.py:35] - Loaded 8 documents from c:\Users\sagar\Downloads\Legal-Link_webapp-main\RAG\data\raw\legal_knowledge_base.json
+2026-04-03 23:17:05 - ingestion.loader - INFO - [loader.py:95] - Total documents loaded: 8
+2026-04-03 23:17:05 - ingestion.loader - INFO - [loader.py:155] - Saved 8 processed documents to c:\Users\sagar\Downloads\Legal-Link_webapp-main\RAG\data\processed\processed_documents.json

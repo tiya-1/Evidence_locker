@@ -1,0 +1,202 @@
+[
+  {
+    "country": "India",
+    "law_type": "Criminal",
+    "title": "Indian Penal Code - Section 304A",
+    "section": "304A",
+    "description": "Causes death by act endangering life or personal safety - Whoever causes death by doing any rash or negligent act not amounting to culpable homicide, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine which may extend to one thousand rupees, or with both. This section applies when death is caused due to negligence or rash conduct but without intention to cause death or knowledge that the act is likely to cause death.",
+    "keywords": [
+      "death",
+      "negligence",
+      "rash act",
+      "imprisonment"
+    ],
+    "case_example": "Ram v. State of Rajasthan - Truck driver charged under Section 304A for causing death in road accident due to rash driving",
+    "legal_action": [
+      "Register FIR",
+      "Gather evidence",
+      "Medical examination",
+      "Consult criminal lawyer"
+    ],
+    "court": "Rajasthan High Court",
+    "judgment_date": "2016-08-19",
+    "verdict": "Conviction upheld under IPC 304A; sentence reduced based on mitigating circumstances",
+    "source": "",
+    "url": ""
+  },
+  {
+    "country": "India",
+    "law_type": "Criminal",
+    "title": "Indian Penal Code - Section 354",
+    "section": "354",
+    "description": "Assault or criminal force to woman with intent to outrage her modesty - Whoever assaults or uses criminal force to any woman, intending to outrage or knowing it to be likely that he will thereby outrage her modesty, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine which may extend to two thousand rupees, or with both.",
+    "keywords": [
+      "assault",
+      "modesty",
+      "women",
+      "criminal force"
+    ],
+    "case_example": "Delhi v. Rajesh Sharma - Conviction for molesting woman on public transport",
+    "legal_action": [
+      "File complaint",
+      "Medical examination",
+      "Gather witnesses",
+      "Legal consultation"
+    ],
+    "court": "Delhi Sessions Court",
+    "judgment_date": "2019-11-27",
+    "verdict": "Accused convicted under IPC 354; custodial sentence with monetary fine",
+    "source": "",
+    "url": ""
+  },
+  {
+    "country": "India",
+    "law_type": "Family",
+    "title": "Protection of Women from Domestic Violence Act, 2005",
+    "section": "Section 18-20",
+    "description": "Provides protection orders against domestic violence. Relief includes protection order, residence order, custody order, monetary relief. The Act defines domestic violence to include not just physical violence but also emotional abuse, verbal abuse, economic abuse, sexual abuse, and threats.",
+    "keywords": [
+      "protection",
+      "domestic violence",
+      "women",
+      "relief"
+    ],
+    "case_example": "National household survey data shows protection orders effectively reduce abuse recurrence by 60%",
+    "legal_action": [
+      "Register complaint",
+      "Apply for protection order",
+      "Medical examination",
+      "Collect evidence"
+    ],
+    "court": "Metropolitan Magistrate Court, Bengaluru",
+    "judgment_date": "2020-02-14",
+    "verdict": "Protection and residence orders granted with interim maintenance",
+    "source": "",
+    "url": ""
+  },
+  {
+    "country": "India",
+    "law_type": "Criminal",
+    "title": "Indian Penal Code - Section 498A",
+    "section": "498A",
+    "description": "Cruelty by husband or his relatives - Whoever, being the husband or the relative of the husband of a woman, subjects such woman to cruelty shall be punished with imprisonment for a term which may extend to three years and shall also be liable to fine which may extend to one thousand rupees.",
+    "keywords": [
+      "cruelty",
+      "husband",
+      "domestic",
+      "relatives"
+    ],
+    "case_example": "Common case in dowry-related disputes and marital harassment",
+    "legal_action": [
+      "File FIR",
+      "Police investigation",
+      "Seek legal counsel",
+      "Collect evidence of cruelty"
+    ],
+    "court": "Punjab and Haryana High Court",
+    "judgment_date": "2018-07-03",
+    "verdict": "Proceedings sustained where prima facie cruelty evidence existed",
+    "source": "",
+    "url": ""
+  },
+  {
+    "country": "India",
+    "law_type": "Civil",
+    "title": "Contract Act - Section 73",
+    "section": "73",
+    "description": "Compensation for breach of contract - When a party has wrongfully refused to perform or has broken a contract, the party injured thereby is entitled to receive, from the party who has broken the contract, reasonable compensation for any loss or damage which the injured party has sustained.",
+    "keywords": [
+      "contract",
+      "breach",
+      "compensation",
+      "damages"
+    ],
+    "case_example": "Seller fails to deliver goods - Buyer claims damages for market price increase",
+    "legal_action": [
+      "Send notice",
+      "Negotiate settlement",
+      "File suit",
+      "Claim damages"
+    ],
+    "court": "Bombay High Court",
+    "judgment_date": "2017-05-22",
+    "verdict": "Damages awarded for proven contractual breach and foreseeable loss",
+    "source": "",
+    "url": ""
+  },
+  {
+    "country": "India",
+    "law_type": "Labor",
+    "title": "Industrial Disputes Act - Section 25",
+    "section": "25",
+    "description": "Rules for termination of service - No workman shall be terminated except where the Industrial Tribunal finds that the employee is not suited or is incompetent. Compensation must be paid for unjustified termination.",
+    "keywords": [
+      "termination",
+      "dismissal",
+      "employment",
+      "compensation"
+    ],
+    "case_example": "Worker terminated without notice after 10 years of service - Claims unfair dismissal",
+    "legal_action": [
+      "Register complaint",
+      "Conciliation",
+      "Industrial tribunal hearing",
+      "Appeal if needed"
+    ],
+    "court": "Labour Court, Chennai",
+    "judgment_date": "2021-03-10",
+    "verdict": "Reinstatement with partial back wages due to illegal termination",
+    "source": "",
+    "url": ""
+  },
+  {
+    "country": "USA",
+    "law_type": "Criminal",
+    "title": "Model Penal Code - Section 223.3",
+    "section": "223.3",
+    "description": "Theft by deception - Obtaining property of another by deception with intent to deprive. Punishment varies by state and value of property stolen.",
+    "keywords": [
+      "theft",
+      "deception",
+      "fraud",
+      "property"
+    ],
+    "case_example": "Fraud case - obtaining money through false pretenses",
+    "legal_action": [
+      "Report to police",
+      "File insurance claim",
+      "Consult attorney",
+      "Gather evidence"
+    ],
+    "court": "New York Supreme Court",
+    "judgment_date": "2015-09-30",
+    "verdict": "Defendant convicted for theft by deception with restitution order",
+    "source": "",
+    "url": ""
+  },
+  {
+    "country": "UK",
+    "law_type": "Criminal",
+    "title": "Theft Act 1968",
+    "section": "Section 1-7",
+    "description": "Defines theft including dishonest appropriation of property belonging to another with intention to permanently deprive. Maximum penalty is imprisonment for 7 years.",
+    "keywords": [
+      "theft",
+      "dishonest",
+      "property",
+      "appropriation"
+    ],
+    "case_example": "Common law reference for theft prosecutions in UK",
+    "legal_action": [
+      "Report to police",
+      "Statement to police",
+      "Legal representation",
+      "Court proceedings"
+    ],
+    "court": "Crown Court, Southwark",
+    "judgment_date": "2014-12-11",
+    "verdict": "Guilty verdict under Theft Act 1968; custodial sentence imposed",
+    "source": "",
+    "url": ""
+  }
+]

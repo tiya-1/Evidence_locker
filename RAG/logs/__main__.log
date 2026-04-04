@@ -1,0 +1,76 @@
+2026-04-03 21:48:40 - __main__ - INFO - [main.py:172] - Starting Legal AI RAG System Example
+2026-04-03 21:48:40 - __main__ - INFO - [main.py:31] - Legal AI RAG System initialized
+2026-04-03 21:48:40 - __main__ - INFO - [main.py:183] - Creating new index from data
+2026-04-03 21:48:40 - __main__ - INFO - [main.py:35] - ============================================================
+2026-04-03 21:48:40 - __main__ - INFO - [main.py:36] - INITIALIZING LEGAL AI RAG PIPELINE
+2026-04-03 21:48:40 - __main__ - INFO - [main.py:37] - ============================================================
+2026-04-03 21:48:40 - __main__ - INFO - [main.py:40] - 
+[STEP 1] Loading legal documents...
+2026-04-03 21:48:40 - __main__ - INFO - [main.py:45] - 
+[STEP 2] Chunking documents...
+2026-04-03 21:48:40 - __main__ - INFO - [main.py:50] - 
+[STEP 3] Generating embeddings...
+2026-04-03 21:50:08 - __main__ - INFO - [main.py:55] - 
+[STEP 4] Building vector index...
+2026-04-03 21:50:11 - __main__ - INFO - [main.py:65] - 
+============================================================
+2026-04-03 21:50:11 - __main__ - INFO - [main.py:67] - ============================================================
+
+2026-04-03 21:50:11 - __main__ - INFO - [main.py:99] - 
+============================================================
+2026-04-03 21:50:11 - __main__ - INFO - [main.py:100] - ANALYZING LEGAL DISPUTE
+2026-04-03 21:50:11 - __main__ - INFO - [main.py:101] - ============================================================
+2026-04-03 21:50:11 - __main__ - INFO - [main.py:102] - Description: 
+    My employer terminated my employment without notice or severance pay. 
+    I worked there for 5...
+2026-04-03 21:50:11 - __main__ - INFO - [main.py:110] - 
+Retrieving relevant legal documents...
+2026-04-03 21:50:11 - __main__ - INFO - [main.py:117] - Retrieved 0 relevant documents
+2026-04-03 21:50:11 - __main__ - INFO - [main.py:129] - ============================================================
+
+2026-04-03 21:52:44 - __main__ - INFO - [main.py:172] - Starting Legal AI RAG System Example
+2026-04-03 21:52:44 - __main__ - INFO - [main.py:31] - Legal AI RAG System initialized
+2026-04-03 21:52:44 - __main__ - INFO - [main.py:180] - Using existing index
+2026-04-03 21:52:44 - __main__ - INFO - [main.py:71] - Loading existing vector index...
+2026-04-03 21:52:45 - __main__ - INFO - [main.py:77] - [OK] Index loaded successfully
+2026-04-03 21:52:45 - __main__ - INFO - [main.py:99] - 
+============================================================
+2026-04-03 21:52:45 - __main__ - INFO - [main.py:100] - ANALYZING LEGAL DISPUTE
+2026-04-03 21:52:45 - __main__ - INFO - [main.py:101] - ============================================================
+2026-04-03 21:52:45 - __main__ - INFO - [main.py:102] - Description: 
+    My employer terminated my employment without notice or severance pay. 
+    I worked there for 5...
+2026-04-03 21:52:45 - __main__ - INFO - [main.py:110] - 
+Retrieving relevant legal documents...
+2026-04-03 21:53:22 - __main__ - INFO - [main.py:117] - Retrieved 1 relevant documents
+2026-04-03 21:53:22 - __main__ - INFO - [main.py:129] - ============================================================
+
+2026-04-03 21:58:14 - __main__ - INFO - [main.py:211] - Starting API server on 0.0.0.0:8000
+2026-04-03 21:59:02 - __main__ - INFO - [main.py:211] - Starting API server on 0.0.0.0:8000
+2026-04-03 22:01:06 - __main__ - INFO - [main.py:211] - Starting API server on 0.0.0.0:8000
+2026-04-03 22:03:08 - __main__ - INFO - [main.py:211] - Starting API server on 0.0.0.0:8000
+2026-04-03 22:26:49 - __main__ - INFO - [main.py:211] - Starting API server on 0.0.0.0:8000
+2026-04-03 22:28:51 - __main__ - INFO - [main.py:211] - Starting API server on 0.0.0.0:8000
+2026-04-03 22:29:51 - __main__ - INFO - [main.py:211] - Starting API server on 0.0.0.0:8000
+2026-04-03 22:39:17 - __main__ - INFO - [main.py:211] - Starting API server on 0.0.0.0:8000
+2026-04-03 23:15:36 - __main__ - INFO - [main.py:172] - Starting Legal AI RAG System Example
+2026-04-03 23:15:36 - __main__ - INFO - [main.py:31] - Legal AI RAG System initialized
+2026-04-03 23:15:36 - __main__ - INFO - [main.py:180] - Using existing index
+2026-04-03 23:15:36 - __main__ - INFO - [main.py:71] - Loading existing vector index...
+2026-04-03 23:15:53 - __main__ - INFO - [main.py:77] - [OK] Index loaded successfully
+2026-04-03 23:15:53 - __main__ - INFO - [main.py:99] - 
+============================================================
+2026-04-03 23:15:53 - __main__ - INFO - [main.py:100] - ANALYZING LEGAL DISPUTE
+2026-04-03 23:15:53 - __main__ - INFO - [main.py:101] - ============================================================
+2026-04-03 23:15:53 - __main__ - INFO - [main.py:102] - Description: 
+    My employer terminated my employment without notice or severance pay. 
+    I worked there for 5...
+2026-04-03 23:15:53 - __main__ - INFO - [main.py:110] - 
+Retrieving relevant legal documents...
+2026-04-03 23:16:02 - __main__ - INFO - [main.py:211] - Starting API server on 0.0.0.0:8000
+2026-04-03 23:18:18 - __main__ - INFO - [main.py:211] - Starting API server on 0.0.0.0:8000
+2026-04-04 01:30:33 - __main__ - INFO - [main.py:211] - Starting API server on 0.0.0.0:8000
+2026-04-04 01:48:04 - __main__ - INFO - [main.py:211] - Starting API server on 0.0.0.0:8000
+2026-04-04 01:57:58 - __main__ - INFO - [main.py:211] - Starting API server on 0.0.0.0:8000
+2026-04-04 02:05:04 - __main__ - INFO - [main.py:211] - Starting API server on 0.0.0.0:8000
+2026-04-04 02:09:11 - __main__ - INFO - [main.py:211] - Starting API server on 0.0.0.0:8000

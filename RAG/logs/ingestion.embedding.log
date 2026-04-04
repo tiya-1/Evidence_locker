@@ -1,0 +1,37 @@
+2026-04-03 21:49:44 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-03 21:50:08 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
+2026-04-03 21:50:08 - ingestion.embedding - INFO - [embedding.py:113] - Generated embeddings for 8 documents
+2026-04-03 21:50:09 - ingestion.embedding - INFO - [embedding.py:113] - Generated embeddings for 8 documents
+2026-04-03 21:53:15 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-03 21:53:22 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
+2026-04-03 22:00:18 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-03 22:00:23 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
+2026-04-03 22:02:14 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-03 22:02:20 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
+2026-04-03 22:04:04 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-03 22:04:10 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
+2026-04-03 22:08:46 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-03 22:08:53 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
+2026-04-03 22:09:02 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-03 22:09:08 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
+2026-04-03 22:22:48 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-03 22:22:53 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
+2026-04-03 22:31:48 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-03 22:31:54 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
+2026-04-03 22:40:11 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-03 22:40:17 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
+2026-04-03 23:16:59 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-03 23:17:06 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
+2026-04-03 23:17:48 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-03 23:17:54 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
+2026-04-03 23:17:54 - ingestion.embedding - INFO - [embedding.py:113] - Generated embeddings for 8 documents
+2026-04-04 01:37:51 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-04 01:37:57 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
+2026-04-04 01:48:59 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-04 01:49:05 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
+2026-04-04 01:58:50 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-04 01:58:55 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
+2026-04-04 02:05:44 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-04 02:05:49 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
+2026-04-04 02:09:38 - ingestion.embedding - INFO - [embedding.py:23] - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-04-04 02:09:43 - ingestion.embedding - INFO - [embedding.py:25] - Embedding model loaded successfully (dim=384)
